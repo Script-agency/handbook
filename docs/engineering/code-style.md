@@ -329,11 +329,11 @@ export class UserController {
 
 ```python
 def get_user_by_id(self, user_id: int) -> UserDto:
-    """Возвращает пользователя по ID.
+    ```Возвращает пользователя по ID.
 
     Raises:
         UserNotFoundError: если пользователь не найден.
-    """
+    ```
     ...
 ```
 
