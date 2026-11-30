@@ -1,6 +1,9 @@
 const sidebars = {
   handbookSidebar: [
     'readme',
+    'code-of-conduct',
+    'contributing',
+    'security',
     {
       type: 'category',
       label: 'Инженерия',
