@@ -36,24 +36,24 @@
 
 | Элемент                              | 	Соглашение                                             | 	Пример                                 |
 |--------------------------------------|---------------------------------------------------------|-----------------------------------------|
-| Классы                               | 	PascalCase                                             | 	UserController, IdRange                |
-| Интерфейсы                           | 	PascalCase с префиксом `I`                             | 	IUserRepository                        |
-| Трейты                               | 	PascalCase с суффиксом `Trait`                         | 	LoggableTrait                          |
-| Абстрактные классы                   | 	PascalCase с префиксом `Abstract`                      | 	AbstractRepository                     |
-| Исключения                           | 	PascalCase с суффиксом `Exception`                     | 	UserNotFoundException                  |
-| DTO-классы                           | 	PascalCase с суффиксом `Dto`                           | 	UserDto, CollectionDto                 |
-| Репозитории (интерфейсы/реализации)  | 	PascalCase с суффиксом `Repository`                    | 	CommandRepository, IUserRepository     |
-| Репозитории (реализации бд)          | 	PascalCase с суффиксом `Repository` и префиксом `Db`   | 	DbCommandRepository, DbUserRepository  |
-| Persistance (файлы записи бд)        | 	PascalCase с суффиксом `AR`                            | 	DbCommandRepository, DbUserRepository  |
-| Value Object'ы                       | 	PascalCase, описывают сущность                         | 	IdRange, Email                         |
-| Контроллеры                          | 	PascalCase с суффиксом `Controller`                    | 	UserController, DocsController         |
-| Свойства / переменные                | 	camelCase                                              | 	$userName, $createdAt                  |
-| Константы                            | 	UPPER_SNAKE_CASE                                       | 	STATUS_ACTIVE                          |
-| Методы / функции                     | 	camelCase                                              | 	getUserById(), handleRequest()         |
-| Приватные методы                     | 	camelCase с префиксом `_` (опционально)                | 	_formatArgs() (в шаблоне используется) |
-| Файлы классов                        | 	соответствуют классу	                                 | UserController.php                      |
-| Конфигурационные файлы               | 	snake_case                                             | 	db.php, modules.php                    |
-| Интегрирующие конфиг-файлы           | 	snake_case с префиксом `__`                            | 	__include.php                          |
+| Классы                               | 	PascalCase                                             | 	`UserController`, `IdRange`                |
+| Интерфейсы                           | 	PascalCase с префиксом `I`                             | 	`IUserRepository`                        |
+| Трейты                               | 	PascalCase с суффиксом `Trait`                         | 	`LoggableTrait`                          |
+| Абстрактные классы                   | 	PascalCase с префиксом `Abstract`                      | 	`AbstractRepository`                     |
+| Исключения                           | 	PascalCase с суффиксом `Exception`                     | 	`UserNotFoundException`                  |
+| DTO-классы                           | 	PascalCase с суффиксом `Dto`                           | 	`UserDto`, `CollectionDto`                 |
+| Репозитории (интерфейсы/реализации)  | 	PascalCase с суффиксом `Repository`                    | 	`CommandRepository`, `IUserRepository`     |
+| Репозитории (реализации бд)          | 	PascalCase с суффиксом `Repository` и префиксом `Db`   | 	`DbCommandRepository`, `DbUserRepository`  |
+| Persistance (файлы записи бд)        | 	PascalCase с суффиксом `AR`                            | 	`DbCommandRepository`, `DbUserRepository`  |
+| Value Object'ы                       | 	PascalCase, описывают сущность                         | 	`IdRange`, `Email`                         |
+| Контроллеры                          | 	PascalCase с суффиксом `Controller`                    | 	`UserController`, `DocsController`         |
+| Свойства / переменные                | 	camelCase                                              | 	`$userName`, `$createdAt`                  |
+| Константы                            | 	UPPER_SNAKE_CASE                                       | 	`STATUS_ACTIVE`                          |
+| Методы / функции                     | 	camelCase                                              | 	`getUserById()`, `handleRequest()`         |
+| Приватные методы                     | 	camelCase с префиксом `_` (опционально)                | 	`_formatArgs()` (в шаблоне используется) |
+| Файлы классов                        | 	соответствуют классу	                                 | `UserController.php`                      |
+| Конфигурационные файлы               | 	snake_case                                             | 	`db.php`, `modules.php`                    |
+| Интегрирующие конфиг-файлы           | 	snake_case с префиксом `__`                            | 	`__include.php`                          |
 
 ### 2.3 TypeScript / JavaScript
 
