@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://handbook.thescript.agency/sitemap.xml
