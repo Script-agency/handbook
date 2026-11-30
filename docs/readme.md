@@ -79,35 +79,32 @@
 ```text
 ./docs/
 ├── readme.md
-├── code-of-conduct.md
-├── contributing.md
-├── security.md
-├── licenses/
-│   ├── proprietary.md
-│   ├── proprietary-source-available.md
-│   └── mit-attribution.md
 ├── engineering/
-│   ├── code-style.md
 │   ├── architecture.md
+│   ├── code-style.md
+│   ├── ci-cd-and-tech-debt.md
 │   ├── documentation.md
-│   ├── testing.md
-│   └── ci-cd-and-tech-debt.md
+│   └── testing.md
 ├── processes/
 │   ├── development.md
 │   ├── hiring-and-onboarding.md
-│   ├── services-registry.md
-│   └── offboarding.md
+│   ├── offboarding.md
+│   └── services-registry.md
 ├── policies/
-│   ├── privacy-and-confidentiality.md
 │   ├── ai-usage.md
 │   ├── byod.md
-│   └── information-security.md
+│   ├── information-security.md
+│   └── privacy-and-confidentiality.md
+├── licenses/
+│   ├── mit-attribution.md
+│   ├── proprietary-sa.md
+│   └── proprietary.md
 └── docflow/
     ├── overview.md
     └── templates/
-        ├── pd-deletion-request.md
+        ├── external-project-priority.md
         ├── pd-access-request.md
-        └── external-project-priority.md
+        └── pd-deletion-request.md
 ```
 
 ---
