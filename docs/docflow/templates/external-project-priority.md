@@ -5,7 +5,7 @@
 
 ---
 
-"""text
+```text
 Руководителю Script Agency
 ИП Кузнецову Даниле Алексеевичу
 E-mail: company@thescript.agency
@@ -14,7 +14,7 @@ E-mail: company@thescript.agency
 E-mail в системе Passport: [ваш email]
 Профиль GitHub: [ссылка на GitHub]
 Текущий грейд / роль: [например, jun+ / Backend]
-"""
+```
 
 ## ЗАЯВЛЕНИЕ
 **о приоритетном рассмотрении кандидатуры на внешний коммерческий проект**
