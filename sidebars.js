@@ -22,6 +22,7 @@ const sidebars = {
       collapsed: false,
       items: [
         'processes/development',
+        'processes/methodology-waterfall-scrum',
         'processes/hiring-and-onboarding',
         'processes/services-registry',
         'processes/offboarding',
