@@ -23,6 +23,7 @@ const sidebars = {
       items: [
         'processes/development',
         'processes/methodology-waterfall-scrum',
+        'processes/internship',
         'processes/hiring-and-onboarding',
         'processes/services-registry',
         'processes/offboarding',
@@ -63,6 +64,8 @@ const sidebars = {
             'docflow/templates/pd-access-request',
             'docflow/templates/pd-deletion-request',
             'docflow/templates/external-project-priority',
+            'docflow/templates/inclusion-co-authorship',
+            'docflow/templates/refusal-co-authorship',
           ],
         },
       ],
